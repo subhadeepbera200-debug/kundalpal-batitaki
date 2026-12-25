@@ -1,0 +1,45 @@
+* { box-sizing: border-box; font-family: sans-serif; }
+body { margin: 0; background: #eef7ee; color: #123d1e; }
+
+header {
+  background: #1b7a35; color: white;
+  text-align: center; padding: 20px 10px;
+}
+header h1 { margin: 0; font-size: 30px; }
+header p { margin: 6px 0 0; font-size: 16px; }
+
+.page {
+  max-width: 480px; margin: 20px auto;
+  background: white; padding: 22px;
+  border-radius: 16px;
+}
+.hidden { display: none; }
+h2 { text-align: center; font-size: 26px; }
+
+input, select {
+  width: 100%; padding: 16px; margin: 8px 0;
+  font-size: 18px; border: 2px solid #b9d9be;
+  border-radius: 12px;
+}
+
+.bigBtn {
+  width: 100%; padding: 18px; margin-top: 12px;
+  background: #1b7a35; color: white;
+  font-size: 22px; font-weight: bold;
+  border: none; border-radius: 12px;
+}
+p { text-align: center; font-size: 17px; }
+a { color: #1b7a35; font-weight: bold; }
+
+.villagePhoto { width: 100%; border-radius: 14px; }
+.caption { margin-top: 6px; font-weight: bold; }
+
+.menu {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 12px; margin-top: 16px;
+}
+.menu button {
+  padding: 22px 6px; font-size: 19px; font-weight: bold;
+  background: #e3f3e5; color: #123d1e;
+  border: 2px solid #1b7a35; border-radius: 14px;
+}
