@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>কুন্দলপাল বাতিতাকী</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🏡 কুন্দলপাল বাতিতাকী</h1>
+  <p>আমাদের গ্রাম • আমাদের গর্ব • আমাদের ভবিষ্যৎ</p>
+</header>
+
+<!-- লগইন পেজ -->
+<section id="loginPage" class="page">
+  <h2>লগইন করুন</h2>
+  <input type="tel" id="loginPhone" placeholder="ফোন নম্বর লিখুন">
+  <input type="password" id="loginPass" placeholder="পাসওয়ার্ড লিখুন">
+  <button class="bigBtn" onclick="login()">ঢুকুন</button>
+  <p>নতুন হলে <a href="#" onclick="showPage('joinPage')">যোগ দিন</a></p>
+</section>
+
+<!-- যোগ দিন পেজ -->
+<section id="joinPage" class="page hidden">
+  <h2>যোগ দিন</h2>
+  <input type="text" id="joinName" placeholder="নাম লিখুন">
+  <input type="tel" id="joinPhone" placeholder="ফোন নম্বর লিখুন">
+  <input type="password" id="joinPass" placeholder="পাসওয়ার্ড লিখুন">
+  <select id="joinPara">
+    <option value="">কোন পাড়ায় থাকেন বেছে নিন</option>
+    <option>বেরা পাড়া</option>
+    <option>সামন্ত পাড়া</option>
+    <option>বাথ পাড়া</option>
+    <option>মাইতি পাড়া</option>
+    <option>হরিজন পাড়া</option>
+    <option>সাথ পাড়া</option>
+    <option>খাটুয়া পাড়া</option>
+    <option>পাল পাড়া</option>
+    <option>বারিক পাড়া</option>
+    <option>সুর পাড়া</option>
+    <option>বাঘ পাড়া</option>
+  </select>
+  <input type="text" id="joinNeighbour" placeholder="বাড়ির পাশে কার বাড়ি">
+  <button class="bigBtn" onclick="join()">যোগ দিন</button>
+  <p>আগে থেকে আছেন? <a href="#" onclick="showPage('loginPage')">লগইন করুন</a></p>
+</section>
+
+<!-- অপেক্ষা পেজ -->
+<section id="waitPage" class="page hidden">
+  <h2>⏳ অপেক্ষা করুন</h2>
+  <p>অ্যাডমিন অনুমতি দিলে ঢুকতে পারবেন।</p>
+  <p>শুধু কুন্দলপাল বাতিতাকী গ্রামের লোকেরাই ঢুকতে পারবেন।</p>
+</section>
+
+<!-- হোমপেজ -->
+<section id="homePage" class="page hidden">
+  <h2 id="welcome">স্বাগতম</h2>
+  <img src="school.jpg" alt="আমাদের স্কুল" class="villagePhoto">
+  <p class="caption">আমাদের স্কুল</p>
+  <div class="menu">
+    <button>🚨 জরুরি নম্বর</button>
+    <button>⚠️ সমস্যা জানান</button>
+    <button>✅ সমাধান দেখুন</button>
+    <button>👥 গ্রামের মানুষ</button>
+    <button>📞 ফোন করুন</button>
+    <button>📹 ভিডিও কল</button>
+    <button>🤝 সভা / মিছিল</button>
+    <button>📢 নোটিশ বোর্ড</button>
+    <button>🩸 রক্তদাতা</button>
+    <button>💼 কাজের খবর</button>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
